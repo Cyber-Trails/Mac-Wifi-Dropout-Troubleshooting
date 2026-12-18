@@ -1,6 +1,8 @@
 # How I Fixed Mac Wi-Fi Dropouts After Sleep
 
-![Portfolio card: How I resolved Mac Wi-Fi dropouts](assets/project-card.jpg)
+[![Cover slide from the project presentation](docs/presentation-cover.jpg)](https://github.com/Cyber-Trails/Mac-Wifi-Dropout-Troubleshooting/raw/refs/heads/main/docs/Mac-WiFi-Dropout-Troubleshooting.pdf)
+
+[**Download the full presentation (PDF)**](https://github.com/Cyber-Trails/Mac-Wifi-Dropout-Troubleshooting/raw/refs/heads/main/docs/Mac-WiFi-Dropout-Troubleshooting.pdf) · [View the project card](assets/project-card.jpg)
 
 **Mildred Owens · Home network troubleshooting · October–November 2025**
 
